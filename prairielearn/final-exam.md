@@ -7,7 +7,7 @@ description:  "Study Guide"
 
 ## 5b-f26 final exam study guide: Practice Exam 02 (final)
 
-This guide is for students taking **Practice Exam 02 (final)** in CMPSC 5B
+This guide is for students taking [**Practice Exam 02 (final)**](https://us.prairielearn.com/pl/course_instance/233626/assessment/2755871) in CMPSC 5B
 (Fall 2026), the practice exam for the final. For each question on it, the
 guide tells you which part of the labs, and which sections of the textbook,
 teach the material you need. If a question gives you trouble, go back to that
