@@ -21,11 +21,11 @@ The practice exam covers lab06 through lab10; see the starter code repos here:
 
 | lab | STARTER code |
 |-|-|
-| lab06 | <https://github.com/ucsb-cs5b-f26/STARTER-lab06 |
-| lab07 | <https://github.com/ucsb-cs5b-f26/STARTER-lab07 |
-| lab08 | <https://github.com/ucsb-cs5b-f26/STARTER-lab08 |
-| lab09 | <https://github.com/ucsb-cs5b-f26/STARTER-lab09 |
-| lab10 | <https://github.com/ucsb-cs5b-f26/STARTER-lab10 |
+| lab06 | <https://github.com/ucsb-cs5b-f26/STARTER-lab06> |
+| lab07 | <https://github.com/ucsb-cs5b-f26/STARTER-lab07> |
+| lab08 | <https://github.com/ucsb-cs5b-f26/STARTER-lab08> |
+| lab09 | <https://github.com/ucsb-cs5b-f26/STARTER-lab09> |
+| lab10 | <https://github.com/ucsb-cs5b-f26/STARTER-lab10> |
 
 
 ### How the practice exam is organized
