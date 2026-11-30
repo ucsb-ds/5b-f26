@@ -16,11 +16,17 @@ get a fresh random version each time).
 
 The textbook is *Computational and Inferential Thinking: The Foundations of
 Data Science*, 2nd edition, free online at <https://inferentialthinking.com/>.
-Lab sections refer to the numbered headings inside each lab notebook
-(`lab06.ipynb` through `lab10.ipynb`).
 
-The practice exam covers Labs 6 through 10. For Labs 1 through 5, see
-practice-exam-01 (Midterm Practice) on PrairieLearn.
+The practice exam covers lab06 through lab10; see the starter code repos here:
+
+| lab | STARTER code |
+|-|-|
+| lab06 | <https://github.com/ucsb-cs5b-f26/STARTER-lab06 |
+| lab07 | <https://github.com/ucsb-cs5b-f26/STARTER-lab07 |
+| lab08 | <https://github.com/ucsb-cs5b-f26/STARTER-lab08 |
+| lab09 | <https://github.com/ucsb-cs5b-f26/STARTER-lab09 |
+| lab10 | <https://github.com/ucsb-cs5b-f26/STARTER-lab10 |
+
 
 ### How the practice exam is organized
 
@@ -33,7 +39,7 @@ practice-exam-01 (Midterm Practice) on PrairieLearn.
   In the tables below they are marked **notebook**.
 * Slot 9 holds two closely related questions. The exam gives you **one** of
   them, and a classmate may get the other. The table lists both.
-* It does not count for a grade, and there is no time limit.
+* The practice exam does not count for a grade, and there is no time limit; however, you are *strongly encouraged* to practice with it multiple times, and time yourself to ensure that you can complete it within the alloted time of 2.5 hours (adjusted for DSP, if appropriate).
 
 Question titles are listed as they appear on PrairieLearn, without the
 "(randomized)" at the end of each one.
